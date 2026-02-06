@@ -1,0 +1,551 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Sahaay EduMap - Empowering Students Across India</title>
+    <meta name="description" content="Guidance, resources, and AI-powered support for students. Personalized exam prep, career advice, and 24/7 assistance.">
+    
+    <!-- Google Fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800&family=Poppins:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+    
+    <!-- Font Awesome for Icons -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    
+    <!-- AOS Animation Library -->
+    <link href="https://unpkg.com/aos@2.3.1/dist/aos.css" rel="stylesheet">
+    
+    <!-- Custom CSS -->
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+    
+    <!-- Sticky Navigation -->
+    <nav class="navbar" id="navbar">
+        <div class="container nav-container">
+            <div class="logo-container">
+                <img src="img/logo.jpeg" alt="Sahaay EduMap Logo" class="logo-img">
+                <span class="logo-text">Sahaay EduMap</span>
+            </div>
+            
+            <div class="nav-toggle" id="navToggle">
+                <span></span>
+                <span></span>
+                <span></span>
+            </div>
+            
+            <ul class="nav-menu" id="navMenu">
+                <li><a href="#home" class="nav-link">Home</a></li>
+                <li><a href="#about" class="nav-link">About</a></li>
+                <li><a href="#impact" class="nav-link">Impact</a></li>
+                <li><a href="#services" class="nav-link">Services</a></li>
+                <li><a href="#contact" class="nav-link">Contact</a></li>
+                <li><a href="register.html" class="btn-primary-small">Join Us</a></li>
+            </ul>
+        </div>
+    </nav>
+
+    <!-- Hero Section -->
+    <section class="hero" id="home">
+        <div class="hero-background">
+            <div class="gradient-overlay"></div>
+            <div class="floating-shapes">
+                <div class="shape shape-1"></div>
+                <div class="shape shape-2"></div>
+                <div class="shape shape-3"></div>
+            </div>
+        </div>
+        
+        <div class="container hero-container">
+            <div class="hero-content" data-aos="fade-up" data-aos-duration="1000">
+                <div class="hero-badge">
+                    <i class="fas fa-graduation-cap"></i>
+                    <span>Empowering Future Leaders</span>
+                </div>
+                
+                <h1 class="hero-title">
+                    Your Learning Path,<br>
+                    <span class="gradient-text">Made Simple</span>
+                </h1>
+                
+                <p class="hero-subtitle">
+                    Breaking barriers, building futures. Expert guidance, AI-powered support, 
+                    and personalized resources for every student across India—because quality 
+                    education shouldn't depend on your location.
+                </p>
+                
+                <div class="hero-cta">
+                    <a href="#contact" class="btn btn-primary">
+                        <span>Get Started Free</span>
+                        <i class="fas fa-arrow-right"></i>
+                    </a>
+                    <a href="#about" class="btn btn-secondary">
+                        <i class="fas fa-play-circle"></i>
+                        <span>Learn More</span>
+                    </a>
+                </div>
+                
+                <div class="hero-trust">
+                    <div class="trust-item">
+                        <i class="fas fa-shield-alt"></i>
+                        <span>100% Free</span>
+                    </div>
+                    <div class="trust-item">
+                        <i class="fas fa-clock"></i>
+                        <span>24/7 Support</span>
+                    </div>
+                    <div class="trust-item">
+                        <i class="fas fa-users"></i>
+                        <span>500+ Resources</span>
+                    </div>
+                </div>
+            </div>
+            
+            <div class="hero-illustration" data-aos="fade-left" data-aos-duration="1000" data-aos-delay="200">
+                <div class="illustration-card card-1">
+                    <i class="fas fa-book-open"></i>
+                    <h4>Expert Guidance</h4>
+                    <p>Learn from the best</p>
+                </div>
+                <div class="illustration-card card-2">
+                    <i class="fas fa-brain"></i>
+                    <h4>AI-Powered</h4>
+                    <p>Smart assistance</p>
+                </div>
+                <div class="illustration-card card-3">
+                    <i class="fas fa-trophy"></i>
+                    <h4>Success Rate</h4>
+                    <p>Proven results</p>
+                </div>
+            </div>
+        </div>
+        
+        <div class="scroll-indicator">
+            <div class="mouse">
+                <div class="wheel"></div>
+            </div>
+            <p>Scroll to explore</p>
+        </div>
+    </section>
+
+    <!-- Impact Counter Section -->
+    <section class="impact-stats" id="impact">
+        <div class="container">
+            <div class="stats-grid">
+                <div class="stat-card" data-aos="fade-up" data-aos-delay="0">
+                    <div class="stat-icon">
+                        <i class="fas fa-user-graduate"></i>
+                    </div>
+                    <div class="stat-number">
+                        <span class="counter" data-target="100">0</span>
+                        <span class="plus">+</span>
+                    </div>
+                    <p class="stat-label">Students Helped</p>
+                </div>
+                
+                <div class="stat-card" data-aos="fade-up" data-aos-delay="100">
+                    <div class="stat-icon">
+                        <i class="fas fa-headset"></i>
+                    </div>
+                    <div class="stat-number">
+                        <span class="highlight">24/7</span>
+                    </div>
+                    <p class="stat-label">Live Assistance</p>
+                </div>
+                
+                <div class="stat-card" data-aos="fade-up" data-aos-delay="200">
+                    <div class="stat-icon">
+                        <i class="fas fa-book"></i>
+                    </div>
+                    <div class="stat-number">
+                        <span class="counter" data-target="500">0</span>
+                        <span class="plus">+</span>
+                    </div>
+                    <p class="stat-label">Resources Available</p>
+                </div>
+                
+                <div class="stat-card" data-aos="fade-up" data-aos-delay="300">
+                    <div class="stat-icon">
+                        <i class="fas fa-award"></i>
+                    </div>
+                    <div class="stat-number">
+                        <span class="counter" data-target="95">0</span>
+                        <span class="plus">%</span>
+                    </div>
+                    <p class="stat-label">Success Rate</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- About Section -->
+    <section class="about-section" id="about">
+        <div class="container">
+            <div class="section-header" data-aos="fade-up">
+                <span class="section-badge">Our Story</span>
+                <h2 class="section-title">Bridging the Education Gap for <span class="gradient-text">Every Student</span></h2>
+                <p class="section-subtitle">
+                    Founded by passionate educators from a reputed Central University, 
+                    we're on a mission to democratize quality education across India.
+                </p>
+            </div>
+            
+            <div class="about-content">
+                <div class="about-story" data-aos="fade-right">
+                    <div class="founder-info">
+                        <div class="founder-card">
+                            <div class="founder-avatar">
+                                <i class="fas fa-user-tie"></i>
+                            </div>
+                            <div class="founder-details">
+                                <h4>Dande Satish</h4>
+                                <p>B.Sc. Statistics</p>
+                            </div>
+                        </div>
+                        <div class="founder-card">
+                            <div class="founder-avatar">
+                                <i class="fas fa-user-tie"></i>
+                            </div>
+                            <div class="founder-details">
+                                <h4>Guttula Harsha Vardhan</h4>
+                                <p>M.Sc. Bioinformatics</p>
+                            </div>
+                        </div>
+                    </div>
+                    
+                    <div class="about-text">
+                        <p>
+                            SaHaay EduMap was founded by two young visionaries who identified a critical gap: 
+                            many talented rural students lack awareness about competitive exams, scholarships, 
+                            and quality educational opportunities.
+                        </p>
+                        <p>
+                            To bridge this gap, they launched SaHaay EduMap with a clear mission—to provide 
+                            the right guidance and information to students across rural India. Whether you're 
+                            preparing for competitive exams in a small town or seeking career guidance in a 
+                            bustling city, we are here to help you navigate your educational journey with confidence.
+                        </p>
+                    </div>
+                </div>
+                
+                <div class="about-features">
+                    <div class="feature-card" data-aos="fade-up" data-aos-delay="0">
+                        <div class="feature-icon">
+                            <i class="fas fa-user-check"></i>
+                        </div>
+                        <h3>Student-First Approach</h3>
+                        <p>We design every feature keeping your needs and challenges in mind.</p>
+                    </div>
+                    
+                    <div class="feature-card" data-aos="fade-up" data-aos-delay="100">
+                        <div class="feature-icon">
+                            <i class="fas fa-hands-helping"></i>
+                        </div>
+                        <h3>Inclusive Education</h3>
+                        <p>Supporting students from all backgrounds with accessible resources.</p>
+                    </div>
+                    
+                    <div class="feature-card" data-aos="fade-up" data-aos-delay="200">
+                        <div class="feature-icon">
+                            <i class="fas fa-bullseye"></i>
+                        </div>
+                        <h3>Goal-Oriented Guidance</h3>
+                        <p>Personalized roadmaps to help you achieve your academic dreams.</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Services Section -->
+    <section class="services-section" id="services">
+        <div class="container">
+            <div class="section-header" data-aos="fade-up">
+                <span class="section-badge">What We Offer</span>
+                <h2 class="section-title">Comprehensive Support for <span class="gradient-text">Your Success</span></h2>
+                <p class="section-subtitle">
+                    Expert mentorship, real-time updates, and personalized support to help you 
+                    confidently plan your education and career journey.
+                </p>
+            </div>
+            
+            <div class="services-grid">
+                <div class="service-card" data-aos="zoom-in" data-aos-delay="0">
+                    <div class="service-icon">
+                        <i class="fas fa-chalkboard-teacher"></i>
+                    </div>
+                    <h3>Expert Mentorship</h3>
+                    <p>One-on-one guidance from experienced educators and industry professionals.</p>
+                    <ul class="service-features">
+                        <li><i class="fas fa-check"></i> Personalized study plans</li>
+                        <li><i class="fas fa-check"></i> Career counseling</li>
+                        <li><i class="fas fa-check"></i> Interview preparation</li>
+                    </ul>
+                </div>
+                
+                <div class="service-card" data-aos="zoom-in" data-aos-delay="100">
+                    <div class="service-icon">
+                        <i class="fas fa-bell"></i>
+                    </div>
+                    <h3>Exam & Scholarship Updates</h3>
+                    <p>Real-time notifications about competitive exams, scholarships, and opportunities.</p>
+                    <ul class="service-features">
+                        <li><i class="fas fa-check"></i> Exam calendars</li>
+                        <li><i class="fas fa-check"></i> Application deadlines</li>
+                        <li><i class="fas fa-check"></i> Eligibility alerts</li>
+                    </ul>
+                </div>
+                
+                <!-- <div class="service-card" data-aos="zoom-in" data-aos-delay="200">
+                    <div class="service-icon">
+                        <i class="fas fa-robot"></i>
+                    </div>
+                    <h3>AI-Powered Assistance</h3>
+                    <p>24/7 intelligent support for your questions, doubts, and learning needs.</p>
+                    <ul class="service-features">
+                        <li><i class="fas fa-check"></i> Instant doubt clearing</li>
+                        <li><i class="fas fa-check"></i> Study recommendations</li>
+                        <li><i class="fas fa-check"></i> Performance tracking</li>
+                    </ul>
+                </div>
+                 -->
+                <div class="service-card" data-aos="zoom-in" data-aos-delay="300">
+                    <div class="service-icon">
+                        <i class="fas fa-book-reader"></i>
+                    </div>
+                    <h3>Resource Library</h3>
+                    <p>Access 500+ curated study materials, previous papers, and learning resources.</p>
+                    <ul class="service-features">
+                        <li><i class="fas fa-check"></i> Study materials</li>
+                        <li><i class="fas fa-check"></i> Mock tests</li>
+                        <li><i class="fas fa-check"></i> Video tutorials</li>
+                    </ul>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Testimonials Section
+    <section class="testimonials-section">
+        <div class="container">
+            <div class="section-header" data-aos="fade-up">
+                <span class="section-badge">Success Stories</span>
+                <h2 class="section-title">What Our Students <span class="gradient-text">Say</span></h2>
+            </div>
+            
+            <div class="testimonials-slider" data-aos="fade-up">
+                <div class="testimonial-card active">
+                    <div class="quote-icon">
+                        <i class="fas fa-quote-left"></i>
+                    </div>
+                    <p class="testimonial-text">
+                        "SaHaay EduMap transformed my preparation journey. The personalized guidance 
+                        and 24/7 support helped me crack my dream exam. Highly recommended for rural students!"
+                    </p>
+                    <div class="testimonial-author">
+                        <div class="author-avatar">
+                            <i class="fas fa-user-graduate"></i>
+                        </div>
+                        <div class="author-info">
+                            <h4>Priya Sharma</h4>
+                            <p>NEET Qualifier, 2024</p>
+                        </div>
+                    </div>
+                </div>
+                
+                <div class="testimonial-card">
+                    <div class="quote-icon">
+                        <i class="fas fa-quote-left"></i>
+                    </div>
+                    <p class="testimonial-text">
+                        "Coming from a small village, I had no idea about scholarships. This platform 
+                        opened doors I didn't know existed. Now I'm studying at a top university!"
+                    </p>
+                    <div class="testimonial-author">
+                        <div class="author-avatar">
+                            <i class="fas fa-user-graduate"></i>
+                        </div>
+                        <div class="author-info">
+                            <h4>Rahul Kumar</h4>
+                            <p>JEE Advanced, AIR 450</p>
+                        </div>
+                    </div>
+                </div>
+                
+                <div class="testimonial-card">
+                    <div class="quote-icon">
+                        <i class="fas fa-quote-left"></i>
+                    </div>
+                    <p class="testimonial-text">
+                        "The mentors at SaHaay EduMap are truly dedicated. They understood my challenges 
+                        and provided customized solutions. Grateful for their support!"
+                    </p>
+                    <div class="testimonial-author">
+                        <div class="author-avatar">
+                            <i class="fas fa-user-graduate"></i>
+                        </div>
+                        <div class="author-info">
+                            <h4>Anjali Patel</h4>
+                            <p>UPSC Aspirant</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+            
+            <div class="slider-controls">
+                <button class="slider-btn prev-btn" id="prevBtn">
+                    <i class="fas fa-chevron-left"></i>
+                </button>
+                <div class="slider-dots" id="sliderDots"></div>
+                <button class="slider-btn next-btn" id="nextBtn">
+                    <i class="fas fa-chevron-right"></i>
+                </button>
+            </div>
+        </div>
+    </section> -->
+
+    <!-- CTA Section -->
+    <section class="cta-section">
+        <div class="container">
+            <div class="cta-content" data-aos="zoom-in">
+                <h2>Interested in Joining Us?</h2>
+                <p>Be part of our mission to empower students across India. Join as a volunteer, mentor, or partner.</p>
+                <a href="register.html" class="btn btn-primary btn-large">
+                    <span>Register Now</span>
+                    <i class="fas fa-arrow-right"></i>
+                </a>
+            </div>
+        </div>
+    </section>
+
+    <!-- Contact Section -->
+    <section class="contact-section" id="contact">
+        <div class="container">
+            <div class="section-header" data-aos="fade-up">
+                <span class="section-badge">Get in Touch</span>
+                <h2 class="section-title">We're Here to <span class="gradient-text">Help</span></h2>
+                <p class="section-subtitle">
+                    Have questions or need assistance? Reach out to us and we'll respond as quickly as possible.
+                </p>
+            </div>
+            
+            <div class="contact-content">
+                <div class="contact-info" data-aos="fade-right">
+                    <div class="contact-card">
+                        <div class="contact-icon">
+                            <i class="fas fa-envelope"></i>
+                        </div>
+                        <h3>Email Us</h3>
+                        <a href="mailto:sahaayedumap@gmail.com">sahaayedumap@gmail.com</a>
+                    </div>
+                    
+                    <div class="contact-card">
+                        <div class="contact-icon">
+                            <i class="fab fa-whatsapp"></i>
+                        </div>
+                        <h3>WhatsApp Support</h3>
+                        <a href="https://whatsapp.com/channel/0029VazeWb29Gv7TyAti4Z10">Chat with us on WhatsApp</a>
+                    </div>
+                    
+                    <div class="contact-social">
+                        <h3>Follow Us</h3>
+                        <div class="social-links">
+                            <a href="https://www.youtube.com/@SahaayEduMap" class="social-link"><i class="fab fa-youtube"></i></a>
+                            <a href="https://whatsapp.com/channel/0029VazeWb29Gv7TyAti4Z10" class="social-link"><i class="fab fa-whatsapp"></i></a>
+                            <a href="https://www.instagram.com/sahaay_edumap" class="social-link"><i class="fab fa-instagram"></i></a>
+                            <!-- <a href="#" class="social-link"><i class="fab fa-linkedin"></i></a> -->
+                        </div>
+                    </div>
+                </div>
+                
+                <div class="contact-form-wrapper" data-aos="fade-left">
+                    <form class="contact-form" id="contactForm" action="https://api.web3forms.com/submit" method="POST" id="form">
+                        <h3>Send a Message</h3>
+                        <input type="hidden" name="access_key" value="a5a684c2-f8a5-4250-ae07-76c2062d9497">
+                        <div class="form-group">
+                            <label for="name">Name</label>
+                            <input type="text" id="name" name="name" required>
+                        </div>
+                        
+                        <div class="form-group">
+                            <label for="email">Email</label>
+                            <input type="email" id="email" name="email" required>
+                        </div>
+                        
+                        <div class="form-group">
+                            <label for="subject">Subject</label>
+                            <input type="text" id="subject" name="subject" required>
+                        </div>
+                        
+                        <div class="form-group">
+                            <label for="message">Message</label>
+                            <textarea id="message" name="message" rows="5" required></textarea>
+                        </div>
+                        
+                        <button type="submit" class="btn btn-primary">
+                            <span>Send Message</span>
+                            <i class="fas fa-paper-plane"></i>
+                        </button>
+                    </form>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="container">
+            <div class="footer-content">
+                <div class="footer-section">
+                    <div class="footer-logo">
+                        <img src="img/logo.jpeg" alt="Sahaay EduMap Logo">
+                        <h3>Sahaay EduMap</h3>
+                    </div>
+                    <p class="footer-description">
+                        To provide the right guidance and information to students across rural India.
+                    </p>
+                </div>
+                
+                <div class="footer-section">
+                    <h4>Quick Links</h4>
+                    <ul class="footer-links">
+                        <li><a href="#home">Home</a></li>
+                        <li><a href="#about">About</a></li>
+                        <li><a href="#services">Services</a></li>
+                        <li><a href="#contact">Contact</a></li>
+                        <li><a href="register.html">Join Us</a></li>
+                    </ul>
+                </div>
+                
+                <div class="footer-section">
+                    <h4>Follow Us</h4>
+                    <div class="footer-social">
+                        <a href="https://www.youtube.com/@SahaayEduMap" class="footer-social-link"><i class="fab fa-youtube"></i></a>
+                        <a href="https://whatsapp.com/channel/0029VazeWb29Gv7TyAti4Z10" class="footer-social-link"><i class="fab fa-whatsapp"></i></a>
+                        <a href="https://www.instagram.com/sahaay_edumap" class="footer-social-link"><i class="fab fa-instagram"></i></a>
+                        <!-- <a href="#" class="footer-social-link"><i class="fab fa-linkedin"></i></a> -->
+                    </div>
+                </div>
+            </div>
+            
+            <div class="footer-bottom">
+                <p>&copy; 2025 Sahaay EduMap. All rights reserved.</p>
+                <p>Made with <i class="fas fa-heart"></i> for students across India</p>
+            </div>
+        </div>
+    </footer>
+
+    <!-- Back to Top Button -->
+    <button class="back-to-top" id="backToTop">
+        <i class="fas fa-arrow-up"></i>
+    </button>
+
+    <!-- AOS Animation Library -->
+    <script src="https://unpkg.com/aos@2.3.1/dist/aos.js"></script>
+    
+    <!-- Custom JavaScript -->
+    <script src="script.js"></script>
+</body>
+</html>
